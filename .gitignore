@@ -1,0 +1,37 @@
+# Maven
+target/
+*.war
+*.jar
+*.class
+
+# IDE
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+.vscode/
+*.suo
+*.user
+*.sln
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Database
+database/
+*.db
+*.sqlite
+
+# Temp
+*.tmp
+*~
+*.bak
+
+# Docs / img (pero no los ignoramos, los subimos como evidencia)
+# Los archivos de img/ se suben intencionalmente
+
+# Plan de trabajo interno (no se sube al repositorio)
+readme0.md
